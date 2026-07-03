@@ -1,0 +1,46 @@
+# Python bytecode files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+env/
+venv/
+.venv/
+.Python
+
+# Installer directories
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+.eggs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Runtime artifacts
+logs/
+backups/
+output/
+*.log
+*.sqlite3
+*.db
+
+# User-specific config
+config/user_config.yaml
+
+# OneDrive temporary files
+~$*
+.~*
